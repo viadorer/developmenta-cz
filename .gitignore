@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Interní složky
+.claude/
+stitch_developmenta_web_design_prototype/
+data/raw.json
